@@ -11,6 +11,9 @@ const Footer = () => {
                         <h2 className="text-2xl font-bold mb-4">Bizimle İletişime Geçin</h2>
                         <p className="text-gray-300 mb-6">Sizlerle iletişimde olmaktan mutluluk duyarız! Bize her zaman ulaşabilirsiniz.</p>
                         <p className="text-gray-300 mb-6">© 2024 {COMPANY_INFO.shortName}. Tüm hakları saklıdır.</p>
+                        <a href="/gizlilik-politikasi/" className="text-gray-300 underline hover:text-white">
+                            Gizlilik Politikası
+                        </a>
                     </div>
 
                     {/* Right Column - Contact Links */}
